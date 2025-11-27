@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Опитування користувачів</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Анкета опитування</h1>
+
+        <form action="save.php" method="post">
+            <label for="name">Ваше ім’я:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="q1">1. Який ваш улюблений жанр музики?</label><br>
+            <select id="q1" name="q1">
+                <option>Rock</option>
+                <option>Pop</option>
+                <option>Rap</option>
+                <option>Electronic</option>
+                <option>Classical</option>
+            </select><br><br>
+
+            <label for="q2">2. Скільки годин на день слухаєте музику?</label><br>
+            <input type="number" id="q2" name="q2" required><br><br>
+
+            <label for="q3">3. Коротко опишіть, що вам подобається в музиці:</label><br>
+            <textarea id="q3" name="q3" rows="4"></textarea><br><br>
+
+            <button type="submit">Надіслати</button>
+        </form>
+
+    </div>
+</body>
+</html>
